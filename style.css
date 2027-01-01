@@ -1,5 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Goudy+Booklettle+1911&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap');
 * {
     box-sizing: border-box;
 }
@@ -65,7 +64,7 @@ section {
     background-color: #fff0c2;
     border-left: 6px solid #976123;
     transform: rotate(-3deg);
-    box-shadow: insert 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
+    box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
 
 }
 
