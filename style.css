@@ -23,6 +23,22 @@ footer p {
     margin: 4px 0;
 }
 
+aside {
+    position: fixed;
+    top: 0;
+    left:0;
+    width: 150px;
+    height: 100vh;
+    background: #362307;
+    color: #eedbb8;
+    padding:24px 14px;
+    text-align:left;
+}
+
+aside h2 {
+    margin:0 0 12px;
+}
+
 aside a {
     display: block;
     margin-top: 6px;
@@ -77,4 +93,8 @@ section {
     margin: 0;
     font-size: 0.95rem;
     line-height: 24px;
+}
+
+.drawer{
+    display: none;
 }
