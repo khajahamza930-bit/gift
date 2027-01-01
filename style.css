@@ -134,3 +134,38 @@ figure{
     font-size:0.9rem;
 }
 
+article h2,
+article p{
+    margin:0 0 6px;
+}
+
+article h2 {
+    font-size: 1.1rem;
+}
+
+ul {
+    margin: 0;
+    padding-left: 20px;
+    text-align: left;
+}
+figure img{
+    width: 100%;
+    height: 95px;
+    object-fit: cover;
+    display: block;
+}
+
+figcaption {
+    font-size: 0.8rem;
+    margin-top: 4px;
+
+}
+.song a{
+    display: inline-block;
+    padding: 4px 6px;
+    background: #fffdf8;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.8rem;
+    
+}
